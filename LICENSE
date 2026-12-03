@@ -1,0 +1,24 @@
+MV Stage — Proprietary Software License
+
+Copyright (c) 2026 MV Project. All rights reserved.
+
+Permission is granted to download, install, and use the official MV Stage
+compiled binary releases for personal, non-commercial use. Redistribution,
+modification, reverse engineering, or commercial use of MV Stage without
+prior written permission from the copyright holder is prohibited, except as
+permitted by applicable law.
+
+DISCLAIMER:
+MV Stage is a general-purpose multi-view browser and media client that
+includes no pre-configured addons, feeds, or media content. Users are solely
+responsible for ensuring they have the legal right to access any URLs,
+services, or endpoints they connect.
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+THIRD-PARTY COMPONENTS:
+MV Stage bundles open-source components (including Electron, Chromium,
+hls.js, ws, and electron-updater) governed by their respective open-source
+licenses. See THIRD-PARTY-LICENSES.txt included with each release.
